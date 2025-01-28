@@ -1,1 +1,1 @@
-Welcome to the NetForge wiki!
+The **NetForge** is a library that provides a user-friendly and intuitive user interface for performing CRUD operations on your database entities within your .NET applications.

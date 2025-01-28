@@ -1,5 +1,3 @@
-# Global Configurations
-
 ## Customizing the Endpoint
 
 By default, NetForge Admin is running on */admin* but you can configure to use your custom endpoint like this:
