@@ -14,14 +14,9 @@
 - [Generated Properties](#generated-properties)
 - [Rich Text Field](#rich-text-field)
 - [Image Properties](#image-properties)
-    - [Configuration](#configuration)
-    - [Max image size](#max-image-size)
 - [Read-only Properties](#read-only-properties)
-    - [Configuration](#configuration-1)
 - [String Truncate](#string-truncate)
-    - [Configuration](#configuration-2)
 - [Multiline Text Field Property](#multiline-text-field-property)
-    - [Configuration](#configuration-3)
 
 You can customize entity properties as well. For example, you can change display name, add description, hide it or change property column order.
 

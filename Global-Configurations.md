@@ -13,10 +13,6 @@
     - [Configuration](#configuration)
     - [Headers Expansion](#headers-expansion)
     - [Success Messages](#success-messages)
-        - [Create](#create)
-        - [Save](#save)
-        - [Delete](#delete)
-        - [Bulk Delete](#bulk-delete)
 - [Exclude All Entities and Include Specific Only](#exclude-all-entities-and-include-specific-only)
 
 ## Customizing the Endpoint
