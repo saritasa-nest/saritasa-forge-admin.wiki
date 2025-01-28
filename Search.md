@@ -1,4 +1,11 @@
-## Search input on entity details page
+## Contents
+
+- [Search Input on Entity Details Page](#search-input-on-entity-details-page)
+- [Search Types](#search-types)
+- [Configuration](#configuration)
+- [Custom Search](#custom-search)
+
+## Search Input on Entity Details Page
 
 Every word in the input will become separate search entry. Phrases between quotes: `"` or `'` will also become separate entries.
 For example take a look at this search string: `"Double quotes" 'Single quotes' Without quotes`.
@@ -9,7 +16,7 @@ There are these search entries:
     3. Without
     4. quotes
 
-## Search types
+## Search Types
 
 Every property can have their own search type.
 
@@ -54,7 +61,7 @@ AND (...)
 
 ## Configuration
 
-By default properties do not have search types.
+By default, properties do not have search types.
 Search type can be customized via Fluent API or attribute.
 
 ### Fluent API
@@ -76,7 +83,7 @@ Search type can be customized via Fluent API or attribute.
 public string Name { get; set; }
 ```
 
-# Custom Search
+## Custom Search
 
 You can configure your own search.
 
