@@ -1,3 +1,11 @@
+## Contents
+
+- [Fluent API](#fluent-api)
+- [Creating an Entity Configuration Class](#creating-an-entity-configuration-class)
+- [Data Attributes](#data-attributes)
+- [Custom Query](#custom-query)
+- [After Update Action](#after-update-action)
+
 In the admin panel, you can customize the way entities are displayed using the Fluent API or special attributes. This enables you to set various properties for your entities, such as their name, description, plural name, etc.
 
 ## Fluent API

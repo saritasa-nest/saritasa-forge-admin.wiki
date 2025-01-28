@@ -1,3 +1,24 @@
+## Contents
+
+- [Customizing the Endpoint](#customizing-the-endpoint)
+- [Customizing the Title](#customizing-the-title)
+- [Configuring Authorization](#configuring-authorization)
+- [Search](#search)
+- [View Site URL](#view-site-url)
+- [Grouping](#grouping)
+- [Customizing the UI](#customizing-the-ui)
+    - [Main Layout Overriding](#main-layout-overriding)
+    - [Head Tag Overriding](#head-tag-overriding)
+    - [Create Groups for Entities](#create-groups-for-entities)
+    - [Configuration](#configuration)
+    - [Headers Expansion](#headers-expansion)
+    - [Success Messages](#success-messages)
+        - [Create](#create)
+        - [Save](#save)
+        - [Delete](#delete)
+        - [Bulk Delete](#bulk-delete)
+- [Exclude All Entities and Include Specific Only](#exclude-all-entities-and-include-specific-only)
+
 ## Customizing the Endpoint
 
 By default, NetForge Admin is running on */admin* but you can configure to use your custom endpoint like this:

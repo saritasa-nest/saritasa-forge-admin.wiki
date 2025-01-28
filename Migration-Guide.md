@@ -1,3 +1,7 @@
+## Contents
+
+- [0.5.0-alpha](#050-alpha)
+
 ## 0.5.0-alpha
 
 Pay attention that namespaces of methods `AddNetForge` and `UseNetForge` were changed. 
