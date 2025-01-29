@@ -1,11 +1,14 @@
 ## Contents
 
+- [Default Behavior](#default-behavior)
 - [Relationships](#relationships)
 - [Include Navigation](#include-navigation)
 - [Display navigation data on the entity List View page](#display-navigation-data-on-the-entity-list-view-page)
 - [Display navigation data on the entity Edit page](#display-navigation-data-on-the-entity-edit-page)
 
-By default, navigation properties are hidden from view. But you can customize it for each entity.
+## Default Behavior
+
+Navigation properties are hidden from view. But you can customize it for each entity.
 
 ## Relationships
 

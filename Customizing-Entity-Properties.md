@@ -18,9 +18,10 @@
 - [String Truncate](#string-truncate)
 - [Multiline Text Field Property](#multiline-text-field-property)
 
-You can customize entity properties as well. For example, you can change display name, add description, hide it or change property column order.
-
 ## Fluent API
+
+You can customize entity properties as well. 
+For example, you can change display name, add description, hide it or change property column order.
 
 ```csharp
 optionsBuilder.ConfigureEntity<Address>(entityOptionsBuilder =>
